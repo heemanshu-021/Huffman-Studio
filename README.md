@@ -21,7 +21,7 @@ A production-grade, university-level text compression platform powered by an aut
 - [Known Limitations](#known-limitations)
 - [Engineering Roadmap](#engineering-roadmap)
 - [License](#license)
-
+ 
 ---
 
 ## Overview
@@ -359,6 +359,6 @@ It covers:
 ---
 
 ## License
-
+ 
 This project is prepared for academic study, computer science university coursework, and portfolio demonstration.
 Developed by [heemanshu-021](https://github.com/heemanshu-021).
