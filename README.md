@@ -358,7 +358,20 @@ It covers:
 
 ---
 
+## Contributors & Project Team
+
+This project was developed collaboratively as part of academic coursework for **25CSE0202 — Programming in Java / Algorithms**:
+
+| Contributor | GitHub | Role / Focus Areas |
+| :--- | :--- | :--- |
+| **Heemanshu Singh** | [@heemanshu-021](https://github.com/heemanshu-021) | Lead Architecture, Algorithm Engine & Spring Boot REST API |
+| **Pehoo Angrish** | [@pehooangrish8](https://github.com/pehooangrish8) | Project Research, Algorithm Documentation & UI Design |
+| **Rhythm Uppal** | [@Rhythmuppal18](https://github.com/Rhythmuppal18) | Test Engineering, Performance Benchmarks & QA Verification |
+| **Chirag** | [@Chirag-387](https://github.com/Chirag-387) | Integration Testing, API Validation & Developer Tooling |
+
+---
+
 ## License
  
 This project is prepared for academic study, computer science university coursework, and portfolio demonstration.
-Developed by [heemanshu-021](https://github.com/heemanshu-021).
+Developed by [heemanshu-021](https://github.com/heemanshu-021) and project contributors.
