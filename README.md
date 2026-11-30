@@ -1,4 +1,4 @@
-# Huffman Studio
+-- Huffman Studio
 
 A production-grade, university-level text compression platform powered by an authentic **Java 21** implementation of the **Huffman Coding Algorithm** and an interactive, modern **React 18 + TypeScript + Tailwind CSS** developer workspace.
 
