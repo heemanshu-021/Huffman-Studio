@@ -36,14 +36,14 @@ body {
   color: #ffffff;
 }
 
-/* Focus ringsss */
+/* Focus ringss */
 *:focus-visible {
   outline: 2px solid rgba(16, 185, 129, 0.65);
   outline-offset: 2px;
   border-radius: 6px;
 }
 
-/* Custom scrollbars */
+/* Custom scrollbarss */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
